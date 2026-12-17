@@ -1,0 +1,7 @@
+$ ./scripts/03_health_monitor_functions.sh 1 1
+[03:24:36] [INFO] Starting health check
+[03:24:36] [WARN] Disk usage is 20% (limit 1%)
+[03:24:36] [WARN] Memory usage is 61% (limit 1%)
+[03:24:36] [INFO] Running processes: 497
+[03:24:36] [ERROR] One or more checks failed (exit 1)
+[exit code: 1]

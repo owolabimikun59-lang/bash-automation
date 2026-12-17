@@ -1,0 +1,9 @@
+$ ./scripts/02_health_monitor.sh
+===== System Health Report (2026-12-17 03:24:35) =====
+Disk used:    20%  (limit 80%)
+Memory used:  61%  (limit 90%)  [5062MB of 8192MB]
+Processes:    497
+OK: disk usage is within the limit
+OK: memory usage is within the limit
+RESULT: system healthy (exit 0)
+[exit code: 0]

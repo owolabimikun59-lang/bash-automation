@@ -1,0 +1,4 @@
+- On my Mac the disk showed 20% used and memory about 61%, so the health checks passed at the default limits.
+- Setting the limits to 1 forced the warning path and exit code 1, which proved the checks work.
+- Running script 1 twice showed SKIPPED for existing files, which is what idempotent means.
+- Bad input such as the limit "abc" was rejected with exit code 2 before anything ran.

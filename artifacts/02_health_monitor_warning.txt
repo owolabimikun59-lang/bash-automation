@@ -1,0 +1,9 @@
+$ ./scripts/02_health_monitor.sh 1 1
+===== System Health Report (2026-12-17 03:24:35) =====
+Disk used:    20%  (limit 1%)
+Memory used:  61%  (limit 1%)  [5062MB of 8192MB]
+Processes:    497
+WARNING: disk usage is above 1%
+WARNING: memory usage is above 1%
+RESULT: attention needed (exit 1)
+[exit code: 1]

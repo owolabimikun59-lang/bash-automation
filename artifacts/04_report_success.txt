@@ -1,0 +1,11 @@
+$ ./scripts/04_safe_health_report.sh /Users/mac/bash-automation/artifacts 80 90
+[03:24:37] [INFO] Report saved: /Users/mac/bash-automation/artifacts/health_report_20261217_032436.txt
+Health report - 2026-12-17 03:24:36
+Disk usage:   20% (limit 80%)
+Memory usage: 61% (limit 90%)
+Processes:    497
+Top 3 processes by CPU:
+  /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService 82.4%
+  /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer 11.8%
+  /Applications/Safari.app/Contents/MacOS/Safari 8.2%
+[exit code: 0]

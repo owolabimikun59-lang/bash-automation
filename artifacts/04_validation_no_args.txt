@@ -1,0 +1,4 @@
+$ ./scripts/04_safe_health_report.sh
+[03:24:36] [ERROR] Missing output directory
+Usage: ./scripts/04_safe_health_report.sh <output_dir> [disk_limit] [mem_limit]
+[exit code: 2]

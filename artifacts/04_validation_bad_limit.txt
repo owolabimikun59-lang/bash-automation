@@ -1,0 +1,3 @@
+$ ./scripts/04_safe_health_report.sh /Users/mac/bash-automation/artifacts abc 90
+[03:24:36] [ERROR] Limits must be whole numbers (got 'abc' and '90')
+[exit code: 2]

@@ -1,0 +1,17 @@
+$ ./scripts/01_create_structure.sh /Users/mac/demo_site
+Base directory: /Users/mac/demo_site
+SKIPPED README.txt (already exists)
+SKIPPED config/settings.conf (already exists)
+CREATED logs/run_20261217_032434.log
+---- Structure ----
+/Users/mac/demo_site
+/Users/mac/demo_site/README.txt
+/Users/mac/demo_site/config
+/Users/mac/demo_site/config/settings.conf
+/Users/mac/demo_site/docs
+/Users/mac/demo_site/logs
+/Users/mac/demo_site/logs/run_20261217_032434.log
+/Users/mac/demo_site/src
+/Users/mac/demo_site/src/app
+/Users/mac/demo_site/src/app/modules
+[exit code: 0]

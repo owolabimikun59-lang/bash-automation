@@ -1,0 +1,8 @@
+Health report - 2026-12-17 03:24:36
+Disk usage:   20% (limit 80%)
+Memory usage: 61% (limit 90%)
+Processes:    497
+Top 3 processes by CPU:
+  /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService 82.4%
+  /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer 11.8%
+  /Applications/Safari.app/Contents/MacOS/Safari 8.2%
